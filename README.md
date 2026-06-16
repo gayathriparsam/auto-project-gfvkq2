@@ -1,2 +1,9 @@
-# auto-project-gfvkq2
-A simple terminal-based quiz application
+# Quiz App
+
+A terminal-based quiz application.
+
+## Usage
+
+```bash
+npm start
+```
